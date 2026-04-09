@@ -1,6 +1,6 @@
 ## Porphyry copper spatio-temporal model analysis scripts
 
-This repository contains the Python scripts and notebooks required to extract the data, train the models, and produce the figures from Aflfonso et al. (2024), Spatio-temporal copper prospectivity in the American Cordillera predicted by positive-unlabelled machine learning.
+This repository contains the Python scripts and notebooks required to extract the data, train the models, and produce the figures from Aflfonso et al. (2025), Spatio-temporal copper prospectivity in the American Cordillera predicted by positive-unlabelled machine learning.
 
 Training data can be extracted from the plate model and other input datasets using the `00c-extract_training_data_global.ipynb` and `00b-extract_grid_data.ipynb` notebooks.
 The first of these notebooks extracts data for the positive/negative mineral deposit observations in `source_data/deposit_data_global.csv`, to be used for training and testing.
@@ -9,7 +9,7 @@ The second notebook extracts data for a regular grid of points, to be used to cr
 Alternatively, the above process can be skipped by using pre-prepared data downloaded from the Zenodo repository ([zenodo.org/record/14010839](https://zenodo.org/record/14010839)).
 Running the notebooks in sequence, beginning with `01-create_pu_classifier.ipynb`, will automatically download this data to a directory named `prepared_data`.
 
-Reference: Alfonso, C.P., Müller, R.D., Mather, B. and Anthony, M., 2024. Spatio-temporal copper prospectivity in the American Cordillera predicted by positive-unlabeled machine learning. Geological Society of America Bulletin, https://doi.org/10.1130/B37614.1.<img width="468" height="56" alt="image" src="https://github.com/user-attachments/assets/897ba3b8-e31b-421e-a87f-42eeb1b0d216" />
+Reference: Alfonso, C.P., Müller, R.D., Mather, B. and Anthony, M., 2025. Spatio-temporal copper prospectivity in the American Cordillera predicted by positive-unlabeled machine learning. Geological Society of America Bulletin, https://doi.org/10.1130/B37614.1.<img width="468" height="56" alt="image" src="https://github.com/user-attachments/assets/897ba3b8-e31b-421e-a87f-42eeb1b0d216" />
 
 
 ### To run the notebooks:
